@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCADE SNAKE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div>SCORE: <span id="score">0</span></div>
+            <div>LEVEL: <span id="level">1</span></div>
+            <div>BEST: <span id="high-score">0</span></div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="menu" class="overlay">
+            <h1>ARCADE SNAKE</h1>
+            <p>Appuyez sur ESPACE pour commencer</p>
+        </div>
+        <div id="game-over" class="overlay hidden">
+            <h1>GAME OVER</h1>
+            <p>Score: <span id="final-score">0</span></p>
+            <p>Appuyez sur ESPACE pour rejouer</p>
+        </div>
+    </div>
+    <script type="module" src="src/game.js"></script>
+</body>
+</html>
